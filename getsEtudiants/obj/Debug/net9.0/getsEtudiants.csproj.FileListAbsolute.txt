@@ -1,0 +1,14 @@
+D:\C#\getsEtudiants\getsEtudiants\bin\Debug\net9.0\getsEtudiants.exe
+D:\C#\getsEtudiants\getsEtudiants\bin\Debug\net9.0\getsEtudiants.deps.json
+D:\C#\getsEtudiants\getsEtudiants\bin\Debug\net9.0\getsEtudiants.runtimeconfig.json
+D:\C#\getsEtudiants\getsEtudiants\bin\Debug\net9.0\getsEtudiants.dll
+D:\C#\getsEtudiants\getsEtudiants\bin\Debug\net9.0\getsEtudiants.pdb
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.AssemblyInfoInputs.cache
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.AssemblyInfo.cs
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.csproj.CoreCompileInputs.cache
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.dll
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\refint\getsEtudiants.dll
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.pdb
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\getsEtudiants.genruntimeconfig.cache
+D:\C#\getsEtudiants\getsEtudiants\obj\Debug\net9.0\ref\getsEtudiants.dll
